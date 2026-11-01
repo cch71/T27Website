@@ -17,7 +17,8 @@ main:
 > challenges the boys to live by the Scout Oath and Law.
 
 > [!primary] Sign-ups
-> [Oct 23th Climbing Campout](https://forms.gle/VgHTVG7fN4ShSfu58?target=_blank)
+> [Nov 13th Hiking Campout](https://forms.gle/L1aS35RUnpjszaSG7?target=_blank)
+> [Nov 13th Hiking Campout](https://forms.gle/L1aS35RUnpjszaSG7?target=_blank)
 
 
 > [!primary] Calendar of Events

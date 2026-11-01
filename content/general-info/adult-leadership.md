@@ -94,13 +94,12 @@ organizational chart may be assigned and charged for specific duties.
 | Role                                      | Name              |
 | :---------------------------------------- | :---------------- |
 | Scoutmaster (<scoutmaster@bsatroop27.us>) | Danny Halley      |
-| Assistant Scoutmaster                     | Bill Ansley       |
 | Assistant Scoutmaster                     | Jaime Suarez      |
-| Assistant Scoutmaster                     | Chad Main         |
-| Assistant Scoutmaster                     | Derek Kirby       |
 | Assistant Scoutmaster                     | Julie Fleischmann |
 | Assistant Scoutmaster                     | Michael Spence    |
-| Assistant Scoutmaster                     | Jake Buchert      |
+| Assistant Scoutmaster                     | Laura Suarez      |
+| Assistant Scoutmaster                     | Grant Kail        |
+| Assistant Scoutmaster                     | Maggie Salinas    |
 
 ### Scoutmaster History
 
