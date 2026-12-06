@@ -17,8 +17,8 @@ main:
 > challenges the boys to live by the Scout Oath and Law.
 
 > [!primary] Sign-ups
-> [Nov 13th Hiking Campout](https://forms.gle/L1aS35RUnpjszaSG7?target=_blank)
-> [Nov 13th Hiking Campout](https://forms.gle/L1aS35RUnpjszaSG7?target=_blank)
+> [Sign up for winter camp - which includes transportation and food](https://docs.google.com/forms/d/e/1FAIpQLSdksJGDrMQwNsTV8PIcjHVJ0zM1eG_HFC-C_D7XaD9O3oPlBA/viewform?target=_blank)
+> [Volunteer sign up](https://www.signupgenius.com/go/4090C4EAFA92DA1F85-66759392-t27winter?target=_blank)
 
 
 > [!primary] Calendar of Events
